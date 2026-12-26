@@ -19,7 +19,6 @@ jobs:
           echo "<resources><string name=\"link\">$LINK</string></resources>" > app/src/main/res/values/link.xml
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 17}
-      - uses: android-actions/setup-android@v3
       - uses: gradle/actions/setup-gradle@v4
         with: {gradle-version: '8.9'}
       - run: gradle assembleDebug --stacktrace
