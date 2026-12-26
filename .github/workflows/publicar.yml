@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o fofocass.zip
+      - run: sed -i '/^import android.content/a import android.content.ClipboardManager' app/src/main/java/br/com/fofocass/anonimo/Story.kt
       - name: Configurar
         env:
           GS: ${{ secrets.GOOGLE_SERVICES_JSON }}
